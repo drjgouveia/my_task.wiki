@@ -1,1 +1,1 @@
-[A](.)
+[A](javascript:alert(1);)
