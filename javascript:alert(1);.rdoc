@@ -1,1 +1,1 @@
-XSS[jav&#x0D;ascript:alert('XSS')]
+XSS[jav&#x0D;script:alert('XSS')]
