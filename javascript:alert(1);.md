@@ -1,1 +1,0 @@
-[A](.javascript:alert(1);)
